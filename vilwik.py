@@ -6,7 +6,7 @@ import wikipedia
 wikipedia.set_lang("uz")
 
 # Bot tokenini kiriting (main.py dagi token ishlatildi)
-token = "8629580781:AAHOgv01OUHz8jVzk-qz2_kI0ujqKXgnICE"
+token = "8629580781:AAG8lA1Rl7c1GmLTEAmoRqtRzt1z-ElLui4"
 bot = telebot.TeleBot(token)
 
 @bot.message_handler(commands=["start"])
